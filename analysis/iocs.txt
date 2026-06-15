@@ -1,0 +1,40 @@
+# IOCs - Network Traffic Analysis Project
+# Date: 2026-06-15
+
+## Attacker IPs (Source of port scans)
+10.6.13.133
+10.1.21.58
+10.2.28.88
+
+## Target IPs (Victim hosts)
+10.6.13.3
+10.1.21.2
+10.2.28.2
+
+## Scanned Ports (TCP)
+88      (Kerberos)
+135     (RPC)
+389     (LDAP)
+445     (SMB)
+49668   (ephemeral - PCAP 2)
+49669   (ephemeral - PCAP 1)
+49671   (ephemeral - PCAP 3)
+59774   (ephemeral - PCAP 1)
+62068   (ephemeral - PCAP 3)
+
+## Observed Protocols
+TCP (SYN packets only – no full handshake)
+
+## Attack Patterns
+- Repeated SYN scans (5-6 unique ports per target)
+- Each SYN packet uses a different source port (e.g., 51913, 52540, 53278)
+- High frequency: 175 SYNs over ~4 hours (PCAP 3)
+
+## File Hashes (if any files were extracted)
+None extracted – no file transfers observed.
+
+## DNS / Domains
+None suspicious observed.
+
+## User-Agents
+Not applicable (no HTTP traffic in scans).

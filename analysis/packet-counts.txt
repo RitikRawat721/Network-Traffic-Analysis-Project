@@ -1,0 +1,18 @@
+=== pcaps/2025-06-13-traffic-analysis-exercise.pcap ===
+File name:           pcaps/2025-06-13-traffic-analysis-exercise.pcap
+Number of packets:   48 k
+Capture duration:    2072.441142 seconds
+                     Number of packets = 48877
+
+=== pcaps/2026-01-31-traffic-analysis-exercise.pcap ===
+File name:           pcaps/2026-01-31-traffic-analysis-exercise.pcap
+Number of packets:   51 k
+Capture duration:    623.925423 seconds
+                     Number of packets = 51181
+
+=== pcaps/2026-02-28-traffic-analysis-exercise.pcap ===
+File name:           pcaps/2026-02-28-traffic-analysis-exercise.pcap
+Number of packets:   15 k
+Capture duration:    15689.205001 seconds
+                     Number of packets = 15512
+

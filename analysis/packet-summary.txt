@@ -1,0 +1,2 @@
+Total packets across all PCAPs:
+114k
